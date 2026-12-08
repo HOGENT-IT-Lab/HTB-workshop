@@ -107,7 +107,6 @@ https://hogent-it-lab.github.io/HTB-workshop/slides <!-- URL naar de slides -->
 
 - SpookyPass
 - Flag Command
-- Spookifier (geavanceerder!)
 
 ---
 
